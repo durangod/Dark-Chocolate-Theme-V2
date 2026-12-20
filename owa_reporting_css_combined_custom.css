@@ -1,0 +1,953 @@
+/*  MIT License                                                                   */
+
+/* Copyright (c) [2026] [David Livingston aka Durangod]                           */
+
+/* Permission is hereby granted, free of charge, to any person obtaining a copy   */
+/* of this software and associated documentation files (the "Software"), to deal  */
+/* in the Software without restriction, including without limitation the rights   */
+/* to use, copy, modify, merge, publish, distribute, sublicense, and/or sell      */
+/* copies of the Software, and to permit persons to whom the Software is          */
+/* furnished to do so, subject to the following conditions:                       */
+
+/* The above copyright notice and this permission notice shall be included in all */
+/* copies or substantial portions of the Software.                                */
+
+/* THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR     */
+/* IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,       */
+/* FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE    */
+/* AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER         */
+/* LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,  */
+/* OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE  */
+/* SOFTWARE.                                                                      */
+
+
+/* Dark Chocolate Theme version 2.0.0 released 12-21-2026 */
+
+/* IMPORTANT:  OWA Open Web Analytics does not support third party themes. */
+
+/* CUSTOM Dark Chocolate (dark_chocolate) theme for OWA Open Web Analytics by David Livingston (aka durangodave) */
+/* This is a custom theme derived from OWA css files.  Remember! Just the changes are posted here not the whole css from the original file */
+/* and at this time we do not have custom icons for themes. */
+
+
+/* this file is a custom theme derived from OWA css files, this file relates to owa.reporting-css-combined.css ONLY */
+/* all css in this file will override the same original css code in owa.reporting-css-combined.css ONLY */ 
+
+/* if you need assistance you can reach me at csdurangodaves at outlook dot com */
+/* please be specific (example: OWA dark chocolate theme) with your request as i have many other projects */
+
+
+
+/* colors used 25 */
+
+/* [code,    official color name,    what i call it] */
+
+/* #222121   - Eye Patch             - dark grey black */
+
+/* #462c0d   - brown study           - dark choc brown */
+
+/* #663c1c   - cassiterite brown     - mid choc brown */
+
+/* #51190d   - earth brown           - dark brown */
+
+/* #7e4708   - dried mustard         - darker yellow brown */
+
+/* #653b09   - philippine bronze     - lighter yellow brown */
+
+/* #773c0d   - russet                - orange brown */
+
+/* #ffffff   - white                 - N/A */
+
+/* #000000   - black                 - N/A */
+
+/* #ccd01a   - sun flooded woods     - yellow */
+
+/* #cb6415   - brusque brown         - brite brown */
+
+/* #3a3e3b   - dead sea mud          - grey */
+
+/* #df8d31   - soft pumpkin          - yellow brown  */
+
+/* #b70d0d   - thick red             - brite red */
+
+/* #ef8608   - elden ring orange     - very brite brown */
+
+/* #76400f   - saddlebrown           - main brown */
+
+/* #3e230a   - medium roast          - medium brown */
+
+/* #e86920   - iron orange           - offseet brite brown */
+
+/* #ea6104   - shu red aka shu-iro   - red orange brown */
+
+/* #72cb79   - snow pea              - light green  */
+
+/* #58361a   - bock                  - brownish grey */
+
+/* #33cc5e   - limegreen             - brite green */
+
+/* #f0f51a   - lazer lemon           - brite yellow  */
+
+/* #b45309   - mango tango           - button brown  */
+
+/* #92400e   - korichnewyi brown     - button hover brown  */
+
+
+
+/*
+ *  Login Page 
+ */
+
+.owa_publicCard {
+    background-color: #663c1c;   /* mid choc */
+    border: 1px solid #663c1c;
+}
+
+.owa_publicTitle,
+.owa_publicField label{
+    color: #ffffff;
+}
+
+.owa a {
+    color: #ccd01a;  /* yellow */
+}
+
+.owa a:hover {
+    color: #cb6415;   /* brite brown */
+}
+
+.owa_publicField input,
+.owa_publicField input:focus{
+    border: 1px solid #51190d;  /* dark brown */
+}
+
+.owa_publicField input:focus {
+    outline: 2px solid #51190d; /* dark brown */
+}
+
+
+/* admin area */
+
+ /* effects all selects sitewide */
+ 
+ select:disabled {
+    color: #3a3e3b; /* grey */
+ }
+
+ /* effects all noedits text sitewide */
+ .noedit {
+    color: #000000; 
+ }
+ 
+
+/*
+ * header and page basics
+ */
+
+
+#owa_header {
+    background-color: #76400f; /* main brown */
+    border-bottom: 1px solid #51190d;  /* dark brown */
+}
+
+#owa_main {
+    background-color: #462c0d; /* dark choc brown */
+}
+
+.owa .owa_helpMenuToggle,
+.owa .owa_notificationToggle,
+.owa .owa_userMenuToggle {
+    background: #df8d31; /* yellow brown */
+}
+
+.owa_headerRule::before {
+   background-color: #76400f; /* main brown */
+}
+
+
+/* this is not required as default is white */
+/* but i added it in case we wanted to change the default */
+
+.owa .owa_helpMenuToggle:hover,
+.owa .owa_notificationToggle:hover,
+.owa .owa_userMenuToggle:hover {
+     background: #ffffff;
+}
+
+.owa .owa_userMenuPanel,
+.owa .owa_notificationPanelHeader,
+.owa .owa_helpMenuPanel {
+    background: #df8d31; /* yellow brown */
+}
+
+
+.owa .owa_userMenuItem:hover,
+.owa .owa_headerMenuItem:hover {
+    background-color: #773c0d; /* orange brown */
+    color: #ffffff;
+}
+
+.owa .owa_notificationItems .info_text {
+    color: #000000;
+}
+
+.owa .owa_notificationItems {
+    background-color: #c86920;  /* offseet brite brown */
+}
+
+.owa_siteControlCaret {
+    color: #000000;
+}
+
+.owa_siteControlSummary {
+    background-color: #df8d31; /* yellow brown */
+    border: 1px solid #000000;
+}
+
+.owa_headerSiteControl .owa_siteControlSummary .owa_siteControlOrg, 
+.owa_headerSiteControl .owa_siteControlSummary .owa_siteControlProperty {
+    background-color: #df8d31; /* yellow brown */
+    color: #000000;
+}
+
+.owa_siteControlSummary:hover,
+.owa_siteControlSummary:focus {
+    background-color: #df8d31;  /* yellow brown */
+    border: 1px solid #000000;
+}
+
+.owa_siteControlColumnHead,
+.owa_siteControlItem.is-selected {
+    background-color: #7e4708;  /* darker yellow brown */
+    color: #ffffff;
+}
+
+.owa_siteControlItem.is-selected {
+    border-left-color: #7e4708;  /* darker yellow brown */
+}
+
+.owa_siteControlItem {
+    border-left: 3px solid #653b09; /* lighter yellow brown */
+    border-bottom: 1px solid #653b09; /* lighter yellow brown */
+}
+
+.owa_siteControlColumnHead {
+    border-bottom: 1px solid #000000;
+}
+
+.owa_siteControlSelect,
+.owa_siteControlItemName,
+.owa_siteControlDomain {
+    color: #000000;
+}
+
+.owa_siteControlPanel {
+    background-color: #653b09; /* lighter yellow brown */
+    border: 1px solid #653b09; /* lighter yellow brown */
+}
+
+.owa_siteControlEdit {
+    opacity: 1;
+}
+
+.owa_siteControlItem:hover .owa_siteControlEdit,
+.owa_siteControlItem:focus-within .owa_siteControlEdit,
+.owa_siteControlEdit:focus {
+    color: #ccd01a;  /* yellow */
+}
+
+.owa .error,
+.owa .status,
+.owa .notice {
+    background-color: #b70d0d; /* brite red */
+}
+
+.owa_navShell {
+    background: #773c0d; /* orange brown */
+}
+
+.owa_rail {
+    border-right: 1px solid #000000;
+}
+
+.owa_navShell .owa_railItem {
+    color: #ef8608; /* very brite brown */
+}
+
+.owa_navShell .owa_railItem:hover, 
+.owa_navShell .owa_railEntry:hover > .owa_railItem {
+    color: #000000;
+    background: #773c0d; /* orange brown */
+}
+
+.owa_navShell .owa_railItem.is-current, 
+.owa_navShell .owa_railItem.is-current:hover {
+    background: none;
+    color: #ffffff;
+}
+
+.owa_railFlyout {
+    background: #e86920; /* offset brite brown */
+    color: #000000;
+}
+
+.owa_navColumn {
+    background: #e86920; /* offset brite brown */
+    border-right: 1px solid #000000;
+}
+
+.owa_navShell .owa_navColumnItem {
+    color: #000000;
+}
+
+.owa_navShell .owa_navColumnItem:hover {
+    background: #773c0d; /* orange brown */
+    color: #000000;
+}
+
+.owa_navShell .owa_navColumnItem.is-current,
+.owa_navShell .owa_navColumnItem.is-current:hover {
+    background: #58361a; /* brownish grey */
+    color: #000000;
+}
+
+.owa_grid .owa_gridRow.is-alt td {
+    background: #ea6104;  /* red orange brown */
+}
+
+.owa_grid .owa_gridTable a {
+    color: #ccd01a; /* yellow */
+}
+
+.owa_grid .owa_gridTable:not(.is-compact) .owa_gridRow.is-alt td.owa_gridLead {
+    background: #ea6104;  /* red orange brown */
+    }
+
+.owa_grid .owa_gridTable .owa_gridRowNum {
+    color: #ffffff;
+}
+
+.owa_gridRow {
+    color: #000000;
+}
+
+.owa_grid .owa_gridButton,
+.owa_grid .owa_gridChipRemove,
+.owa_grid .owa_gridPageSize,
+.owa_grid .owa_gridGoTo,
+.owa_gridChip {
+    background-color: #df8d31; /* yellow brown */
+    color: #000000;
+}
+
+.owa_grid .owa_gridSort,
+.owa_grid .owa_gridHeadLabel,
+.owa_gridRange,
+.owa_gridPaging {
+    color: #ffffff;
+}
+
+.owa_grid th.is-sorted .owa_gridSort,
+.owa_grid th.is-sorted .owa_gridHeadLabel {
+    color: #ccd01a; /* yellow */
+}
+
+.owa_grid th.is-sorted .owa_gridSort:hover,
+.owa_grid th.is-sorted .owa_gridHeadLabel:hover {
+    text-decoration: underline;
+}
+
+.owa_grid .owa_gridDimButton .fas {
+    color: #000000;
+}
+
+.owa .owa_moreLinks.owa_cardFoot a {
+    color: #ccd01a; /* yellow */
+}
+
+.owa .owa_moreLinks.owa_cardFoot a:hover {
+    color: #f0f51a; /* brite yellow */
+}
+
+.owa_fieldChevron,
+.owa_fieldCount,
+.owa_fieldTrigger .is-placeholder,
+.owa_fieldTrigger .fa-caret-down,
+.owa_dialogClose {
+    color: #000000;
+}
+
+.owa_fieldSearch,
+.owa_fieldChooser {
+   background: #df8d31; /* yellow brown */
+   color: #000000; 
+}
+
+
+/*
+ * dashboard
+ */
+
+.owa_grid .owa_gridTable.is-compact td.owa_gridDim,
+.owa .owa_shareLabel,
+.owa_reportSectionTitle,
+.owa_grid .owa_gridRowActions,
+.owa_grid .owa_cardExplain,
+.owa_metricDescribed,
+.owa_reportAsOf,
+.owa .owa_builderNote {
+    color: #ffffff;
+}
+
+.owa_grid .owa_gridRow td.owa_gridMetric {
+    color: #000000;
+}
+
+.owa .owa_metricInfobox.owa_metricInfoboxCharted, 
+.owa .owa_metricBoxesSelectable .owa_metricInfobox.owa_metricInfoboxCharted:hover {
+    border-bottom-color: #ccd01a; /* yellow */
+}
+
+.owa_periodField .owa_periodValue,
+.owa_periodField span,
+.owa_gridEmpty, 
+.owa_loadError {
+    color: #000000;
+}
+
+.owa_periodChevron {
+    border-right: 2px solid #000000;
+    border-bottom: 2px solid #000000;
+}
+
+.owa_periodField.is-readonly,
+.owa_periodBadge,
+.owa_periodTrigger {
+    background-color: #df8d31; /* yellow brown */
+    border: 1px solid #000000;
+}
+
+.owa_periodField.is-readonly:hover,
+.owa_periodBadge:hover,
+.owa_periodTrigger:hover {
+    border: 1px solid #000000;
+}
+
+.owa_periodBadge {
+    text-decoration: underline;
+}
+
+.owa_periodList li > button[aria-pressed="true"] {
+    background: #58361a; /* brownish grey */
+    color: #000000;
+}
+
+.owa_periodPanel {
+    background: #462c0d; /* dark choc brown */
+    border: 1px solid #51190d; /* dark brown */
+    color: #ffffff;
+}
+
+button.owa_periodDay.in-r.r-start::before,
+button.owa_periodDay.in-r::before {
+    background-color: #cb6415; /* brite brown */
+}
+
+.owa_periodDay.in-r {
+    color: #000000;
+} 
+
+.owa_periodDay.r-start > span,
+.owa_periodDay.r-end > span {
+   background-color: #ccd01a;  /* yellow */
+   color: #000000;
+}
+
+.owa_periodDay.is-today:not(.r-start):not(.r-end):not(.c-start):not(.c-end) > span {
+   color: #72cb79;  /* light green */ 
+}
+
+
+.owa_periodList li > button:hover,
+.owa_reportedPeriod button {
+    color: #000000;
+}
+
+.owa_periodCalWeek > span {
+    display: inline-flex;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    background-color: #df8d31; /* yellow brown */
+    color: #000000;
+    padding-top: 3px;
+}
+
+.owa_periodWhy,
+.owa_periodWhy b {
+    color: #ffffff;
+}
+
+.owa_periodLabel,
+.owa_periodGroup,
+.owa_periodMonthName {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.owa_periodBtn,
+.owa_periodBtn.is-primary {
+    background-color: #b45309; /* button brown */
+    color: #ffffff;
+}
+
+.owa_periodBtn:hover,
+.owa_periodBtn.is-primary:hover {
+    background-color: #92400e; /* button hover brown */
+    color: #ffffff;
+}
+
+
+.owa .owa_reportSectionHeader .owa_moreLinks a {
+    color: #ccd01a; /* yellow */
+}
+
+.owa .owa_reportSectionHeader .owa_moreLinks a:hover {
+    color: #ccd01a; /* yellow */
+    text-decoration: underline;
+}
+
+/* note - cannot change v carrot color via css - it is a inserted background image */
+
+.owa .owa_chartGranularity {
+    background-color: #df8d31; /* yellow brown */
+    border: 1px solid #000000;
+    color: #000000;
+}
+
+.owa .owa_chartGranularity:hover {
+    border: 1px solid #000000;
+}
+
+
+
+/*
+ * realtime
+ */
+ 
+ .owa_realtimeKpi,
+ .owa_realtimePerMinute,
+ .owa_realtimeMapCard {
+     border: 1px solid #000000;
+ }
+
+.owa_realtimeLead,
+.owa_realtimeHint,
+.owa_realtimeKpiLabel {
+    color: #ffffff;
+}
+
+.owa_realtimeKpiValue{
+    color: #000000;
+}
+
+.owa_realtimeCard {
+    border: 1px solid #000000;
+}
+
+.owa_realtimeBar {
+    background: #33cc5e; /* bright green */
+}
+
+.owa_realtimeTable th {
+    color: #000000;
+    border-bottom: 1px solid #000000;
+}
+
+.owa_realtimeTable td {
+    border-bottom: 1px solid #000000;
+    color: #ffffff;
+}
+
+.owa_realtimeEvents li {
+    border-bottom: 1px solid #000000;
+    color: #ffffff;
+}
+
+.owa_realtimeType {
+    color: #ccd01a; /* yellow */
+}
+
+.owa_realtimeType:hover {
+    text-decoration: underline;
+}
+
+.owa_realtimeEvents li[data-visitor]:hover {
+    background-color: #663c1c; /* mid choc brown */
+}
+
+.owa_realtimeVisitorEvents .owa_realtimeType:hover {
+    text-decoration: none;
+}
+
+.owa_realtimeVisitorEvents li:hover {
+    background-color: #663c1c; /* mid choc brown */
+}
+
+.owa_realtimeBack {
+    background-color: #df8d31; /* yellow brown */
+    color: #000000;
+    border: 1px solid #000000;
+}
+
+.owa_realtimeBack:hover {
+    background-color: #92400e; /* button hover brown */
+    color: #000000;
+    border: 1px solid #000000;
+    cursor: pointer;
+}
+
+
+
+/*
+ * traffic
+ */
+ 
+ .owa_gridBarFill {
+     background: #33cc5e; /* bright green */
+ }
+ 
+ .flot-text {
+    display: none;
+ }
+ 
+ /* had to use important due to inline style */
+ 
+ .flot-text {
+     display: block;
+     color: #000000 !important;
+ }
+ 
+.owa_gridShare,
+.owa .owa_chartTitle {
+    color: #000000;
+}
+
+.owa .owa_tab[aria-selected="true"] {
+    border-bottom-color: #33cc5e; /* bright green */
+    color: #33cc5e; /* bright green */
+}
+
+.owa_grid .owa_gridSortArrow {
+    visibility: visible;
+    color: #ccd01a; /* yellow */
+}
+
+.owa_grid .owa_gridSortArrow:hover {
+    color: #ccd01a; /* yellow */
+}
+
+.owa_grid th.is-sorted .owa_gridSortArrow,
+.owa_grid .owa_gridDimAdd {
+    color: #ccd01a; /* yellow */
+}
+
+.owa_gridPop {
+    background: #df8d31; /* yellow brown */
+}
+
+.owa_grid .owa_gridFilterField,
+.ow_grid .input.owa_gridFilterInput {
+    background: #ccd01a; /* yellow */
+    border: 1px solid #000000;
+}
+
+.owa_grid .owa_gridFieldLabel {
+    color: #000000;
+}
+
+
+/*
+ * custom reports
+ *
+ */
+ 
+ 
+ .owa .owa_editor .owa_button,
+ .owa_widgetPanel .owa_button,
+ .owa .owa_editor .owa_button.is-primary,
+ .owa .owa_widgetPanel .owa_button.is-primary {
+    background: #b45309; /* button brown */
+    border-color: #b45309; /* button brown */
+    color: #ffffff;
+ }
+ 
+ .owa .owa_editor .owa_button:hover,
+ .owa_widgetPanel .owa_button:hover,
+ .owa .owa_editor .owa_button.is-primary:hover,
+ .owa .owa_widgetPanel .owa_button.is-primary:hover {
+    background: #92400e; /* button hover brown */
+    border-color: #92400e; /* button hover brown */
+    color: #ffffff;
+ }
+ 
+ .owa .owa_rosterFilter a,
+ .owa .owa_rosterEmpty {
+     color: #000000;
+ }
+ 
+ .owa .owa_rosterFilter {
+    background: #df8d31; /* yellow brown */ 
+    color: #000000;
+ }
+ 
+ .owa .owa_rosterFilter a.owa_rosterFilterActive {
+    background: #b45309; /* button brown */
+    color: #000000;  
+ }
+ 
+ 
+ .owa .owa_titleActions .owa_button.is-primary {
+    background: #b45309; /* button brown */
+    border-color: #b45309; /* button brown */
+    color: #ffffff; 
+ }
+ 
+ 
+  .owa .owa_titleActions .owa_button.is-primary:hover {
+    background: #92400e; /* button hover brown */
+    border-color: #92400e; /* button hover brown */
+    color: #ffffff;
+ }
+ 
+ .owa .owa_rosterCount,
+ .owa .owa_builderMove,
+ .owa .owa_iconButton,
+ .owa .owa_builderBlockFoot,
+ .owa .owa_builderBlockSummary,
+ .owa .owa_builderBlockKind,
+ .owa .owa_builderBudget {
+     color: #ffffff;
+ }
+ 
+ .owa .owa_editor,
+ .owa .owa_builderEmpty {
+     color: #000000;
+ }
+ 
+.owa .owa_builderBlock {
+    background: #663c1c; /* mid choc brown */
+    color: #ffffff;
+    border: 1px solid #000000;
+} 
+
+.owa .owa_builderAdd {
+    color: #ccd01a; /* yellow */
+    border: 1.5px dashed #000000;
+}
+
+.owa .owa_builderAdd:hover,
+.owa .owa_builderAdd:focus-visible {
+    background: #663c1c; /* mid choc brown */
+    color: #ccd01a; /* yellow */
+    text-decoration: underline;
+    border: 1.5px dashed #000000;
+}
+
+
+.owa .owa_builderBlock.is_editing {
+    border-color: #000000;
+    box-shadow: 0 0 0 1px #000000;
+}
+
+.owa .owa_typeChoice {
+    background: #df8d31; /* yellow brown */
+    border: none;
+}
+
+.owa .owa_typeChoiceHint {
+    color: #000000;
+}
+
+.owa .owa_typeChoiceArt {
+    color: #000000;
+    background: #df8d31; /* yellow brown */
+}
+
+/* when typeChoice is hovered it also changes the other elements */
+
+.owa .owa_typeChoice:hover,
+.owa .owa_typeChoice:hover .owa_typeChoiceArt,
+.owa .owa_typeChoice:hover .owa_typeChoiceHint {
+    background: #653b09; /* lighter yellow brown */
+    color: #ffffff;
+    border: none;
+}
+
+dialog.owa_dialog {
+    border: 1px solid #000000;
+}
+
+
+
+/*
+ * widget settings
+ */
+ 
+ 
+ .owa .owa_widgetPanel {
+    background: #663c1c; /* mid choc brown */
+ } 
+ 
+ .owa .owa_builderNote,
+ .owa .owa_editor label,
+ .owa .owa_widgetPanel label,
+ .owa .owa_widgetPanel legend,
+ .owa .owa_builderLabel,
+ .owa .owa_builderHelp,
+ .owa .owa_widgetPanelKind {
+     color: #000000;
+ }
+ 
+ .owa .owa_builderBlock.is-editing {
+     border-color: #000000;
+     box-shadow: 0 0 0 1px #000000;
+ }
+ 
+ .owa .owa_linkButton {
+     color: #ccd01a; /* yellow */
+ }
+ 
+ .owa .owa_linkButton:hover,
+ .owa .owa_linkButton:focus-visible {
+     color: #ccd01a; /* yellow */
+     text-decoration: underline;
+ }
+ 
+ .owa .owa_editor .owa_button,
+ .owa .owa_widgetPanel .owa_button {
+    background: #b45309; /* button brown */
+    border-color: #b45309; /* button brown */
+    color: #ffffff;
+ }
+ 
+ .owa .owa_filterForm {
+     background: #df8d31; /* yellow brown */ 
+     color: #000000;
+ }
+ 
+ .owa .owa_widgetPanel input[type='text'],
+ .owa .owa_widgetPanel select {
+     color: #000000;
+     border: 1px solid #000000;
+ }
+ 
+ 
+
+
+/*
+ * settings
+ */
+ 
+.owa_navColumnHeading {
+    color: #000000;
+    text-decoration: underline;
+    font-size: 1.15em;
+}
+
+.owa_navColumnToggle {
+    color: #000000;
+}
+ 
+.owa_hierarchyContent .panel_headline {
+    color: #ffffff;
+    border: 1px solid #462c0d; /* dark choc brown */
+    padding: 5px;
+}
+
+.owa_hierarchyContent #panel .owa_panelIntro,
+.owa_hierarchyContent #panel legend {
+    color: #ffffff;
+}
+
+.owa_hierarchyContent #panel {
+    background-color: #462c0d; /* dark choc brown */
+    border: 1px solid #462c0d; /* dark choc brown */
+}
+
+.owa_hierarchyContent #panel table.management {
+   border: 1px solid #653b09; /* lighter yellow brown */ 
+}
+
+.owa_hierarchyContent #panel table.management th,
+.owa_hierarchyContent #panel table.management td {
+    background-color: #3e230a; /* medium brown */
+    color: #ffffff;
+    border: 1px solid #3e230a; /* medium brown */
+}
+
+.owa_cubeStatusGreen {
+    color: #72cb79; /* light green */
+}
+
+label[for="owa_appPasswordName"],
+label[for="owa_appPasswordConfirm"] {
+    color: #000000;
+    font-size: 1.5em;
+}
+
+.owa_hierarchyContent #panel .setting .title,
+.owa_hierarchyContent #panel .setting .description {
+    color: #ffffff;
+}
+
+dialog.owa_dialog {
+    background: #462c0d; /* dark choc brown */
+}
+
+.owa_dialogTitle {
+    color: #000000;
+    font-size: 1.25em;
+}
+
+.setting .owa-inherit-note,
+.owa_hierarchyContent #panel .form-instructions,
+.owa_hierarchyContent #panel .inline_h3,
+.owa_hierarchyContent #panel .setting .label {
+    color: #ffffff;
+}
+
+.owa-override input:checked {
+    background: #33cc5e; /* brite green */
+}
+
+.owa_hierarchyContent #panel input[type="text"]:focus, 
+.owa_hierarchyContent #panel input[type="password"]:focus, 
+.owa_hierarchyContent #panel input[type="number"]:focus  {
+    border-color: #33cc5e; /* brite green */
+    outline: 2px solid #33cc5e; /* brite green */
+}
+
+
+
+/* 
+ * footer
+ */
+ 
+.owa_publicFooter::after {
+    display: block;
+    content: "Using (Third Party) Dark Chocolate Theme By: David Livingston \A Notice: Third Party Themes are not supported by OWA";
+    margin-top: 1em;
+    white-space: pre;
+    line-height: 1.5;
+}
+
+.owa_footer::after {
+    display: block;
+    content: "Using (Third Party) Dark Chocolate Theme By: David Livingston \A Notice: Third Party Themes are not supported by OWA";
+    margin-top: 1em;
+    white-space: pre;
+    line-height: 1.5;
+}

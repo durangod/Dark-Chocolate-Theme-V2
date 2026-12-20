@@ -1,0 +1,45 @@
+/*  MIT License                                                                   */
+
+/* Copyright (c) [2026] [David Livingston aka Durangod]                           */
+
+/* Permission is hereby granted, free of charge, to any person obtaining a copy   */
+/* of this software and associated documentation files (the "Software"), to deal  */
+/* in the Software without restriction, including without limitation the rights   */
+/* to use, copy, modify, merge, publish, distribute, sublicense, and/or sell      */
+/* copies of the Software, and to permit persons to whom the Software is          */
+/* furnished to do so, subject to the following conditions:                       */
+
+/* The above copyright notice and this permission notice shall be included in all */
+/* copies or substantial portions of the Software.                                */
+
+/* THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR     */
+/* IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,       */
+/* FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE    */
+/* AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER         */
+/* LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,  */
+/* OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE  */
+/* SOFTWARE.                                                                      */
+
+
+
+/* Dark Chocolate Theme version 2.0.0 released 12-21-2026 */
+
+/* IMPORTANT:  OWA Open Web Analytics does not support third party themes. */
+
+/* CUSTOM Dark Chocolate (dark_chocolate) theme for OWA Open Web Analytics by David Livingston (aka durangodave) */
+/* This is a custom theme derived from OWA css files.  Remember! Just the changes are posted here not the whole css from the original file */
+/* and at this time we do not have custom icons for themes. */
+
+
+/* OWA Open Web Analytics CUSTOM Dark Chocolate Theme (dark_chocolate) theme by David Livingston (aka durangodave)
+/* this file is a custom theme derived from OWA css files, this file relates to owa.css ONLY */
+/* all css in this file will override the same original css code in owa.css ONLY */ 
+
+/* if you need assistance you can reach me at csdurangodaves at outlook dot com */
+/* please be specific (example: OWA dark chocolate theme) with your request as i have many other projects */
+
+
+/* body - added color as color was empty in original file */
+body {
+      background-color: #222121;  /* dark grey black */
+}
