@@ -15,29 +15,52 @@ Here is a visual example using the OWA 2.0.0 version header
 This is what the head.php file contains in the header BEFORE our link code is inserted.
 
 `<?php /** @var \OWA\Core\ViewScope $view */ ?>`
+
 `<!-- HEAD Elements -->`
+
 `<?php`
+
     `/*`
+    
     ` * Added to a phone's Home Screen, OWA opens as an app: full screen, with`
+    
     ` * its own name and icon (public/base/i/manifest.json). iOS reads the`
+    
     ` * apple-* tags; the manifest serves everything else.`
+    
     ` *`
+    
     ` * The manifest from the public URL, never OWA_ASSETS_URL: its start_url`
+    
     ` * and scope resolve against its own URL and must be OWA's origin.`
+    
     ` */`
 `?>`
+
 `<link rel="manifest" href="<?php $view->out( rtrim( (string) \OWA\Core\CoreAPI::getSetting( 'base', 'public_url' ), '/' ) . '/public/base/i/manifest.json' ); ?>">`
+
 `<link rel="apple-touch-icon" href="<?php $view->out( $view->makeImageLink( 'base/i/owa-app-icon-180.png' ) ); ?>">`
+
 `<meta name="mobile-web-app-capable" content="yes">`
+
 `<meta name="apple-mobile-web-app-capable" content="yes">`
+
 `<meta name="apple-mobile-web-app-title" content="OWA">`
+
 `<meta name="apple-mobile-web-app-status-bar-style" content="default">`
+
 `<meta name="theme-color" content="#ffffff">`
+
 `<?php if(!empty($view->css)): ?>`
+
 `<?php foreach ($view->css as $cssfile): ?>`
+
 `<LINK REL=StyleSheet HREF="<?php $view->out( $cssfile['url'] );?>" TYPE="text/css">`
+
 `<?php endforeach; ?>`
+
 `<?php endif;?>`
+
 
 Notice above that the default OWA css files load, BELOW that section is where you want to copy our theme code in the example below. I have my OWA installed in example.com/analytics/owa_analytics/ . I install the custom theme in example.com/analytics/custom_css/dark_chocolate_2_0_0 which is one level above OWA (a good place for it) to keep it separated from the OWA install. 
 
