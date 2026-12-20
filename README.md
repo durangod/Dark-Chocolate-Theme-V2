@@ -93,3 +93,60 @@ Copy and paste the following code:
 There are elements on some of the pages that i could not change via css (such as preformed chart content) as they were non editable or they were created dynamically via JS and we do not edit core JS files EVER!
 
 Enjoy!  Dave :]
+
+
+In case you would like the list, here are all the colors used in the theme.
+
+colors used 25 
+
+ [code,    official color name,    what i call it] 
+
+ #222121   - Eye Patch             - dark grey black
+
+ #462c0d   - brown study           - dark choc brown 
+
+ #663c1c   - cassiterite brown     - mid choc brown 
+
+ #51190d   - earth brown           - dark brown 
+
+ #7e4708   - dried mustard         - darker yellow brown 
+
+ #653b09   - philippine bronze     - lighter yellow brown
+
+ #773c0d   - russet                - orange brown 
+
+ #ffffff   - white                 - N/A 
+
+ #000000   - black                 - N/A 
+
+ #ccd01a   - sun flooded woods     - yellow 
+
+ #cb6415   - brusque brown         - brite brown 
+
+ #3a3e3b   - dead sea mud          - grey 
+
+ #df8d31   - soft pumpkin          - yellow brown 
+
+ #b70d0d   - thick red             - brite red 
+
+ #ef8608   - elden ring orange     - very brite brown 
+
+ #76400f   - saddlebrown           - main brown 
+
+ #3e230a   - medium roast          - medium brown 
+
+ #e86920   - iron orange           - offseet brite brown 
+ 
+ #ea6104   - shu red aka shu-iro   - red orange brown 
+
+ #72cb79   - snow pea              - light green  
+
+ #58361a   - bock                  - brownish grey 
+
+ #33cc5e   - limegreen             - brite green 
+
+ #f0f51a   - lazer lemon           - brite yellow  
+
+ #b45309   - mango tango           - button brown  
+
+ #92400e   - korichnewyi brown     - button hover brown 
